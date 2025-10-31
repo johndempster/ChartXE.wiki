@@ -1,0 +1,3 @@
+When Chart is not recording you can view the signals stored in the data file using the display controls. Changing the duration of the display window you can obtain either a compressed view of the whole recording in the file or alternatively magnify a small section. The width (period of time displayed) of the display window can be adjusted by entering a value into the **Window Size** box and pressing the return key.
+
+The location of the display window within the recording can be set using the scroll bar at the bottom of the chart display, or by entering a starting time into the **Start Time** box.
