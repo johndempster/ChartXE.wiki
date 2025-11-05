@@ -6,6 +6,8 @@ When Chart is not recording you can view the signals stored in the data file usi
 
 **Vertical:** Select **View > Zoom in..** to increase the vertical magnification of the displayed region of a selected signal channel. Select **View > Zoom out..** to decrease the vertical magnification of the displayed region of a selected signal channel. 
 
+The vertical display range can also be selected by holding down the left-hand mouse button, highlighting the desired region with the mouse, and releasing the button. 
+
 **Grid Lines:** Select **View > Show Grid** to turn on or off grid lines on the chart display.
 
 
