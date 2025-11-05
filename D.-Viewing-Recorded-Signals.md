@@ -1,3 +1,15 @@
-When Chart is not recording you can view the signals stored in the data file using the display controls. Changing the duration of the display window you can obtain either a compressed view of the whole recording in the file or alternatively magnify a small section. The width (period of time displayed) of the display window can be adjusted by entering a value into the **Window Size** box and pressing the return key.
+![alt](https://github.com/user-attachments/assets/54c73d17-7d3d-4aa6-b06e-22b62e4e8feb)
 
-The location of the display window within the recording can be set using the scroll bar at the bottom of the chart display, or by entering a starting time into the **Start Time** box.
+When Chart is not recording you can view the signals stored in the data file using the display controls. 
+
+**Horizontal:** Set **Window Size** to change the duration of the display window to obtain either a compressed view of the whole recording in the file or magnify a small section. The location of the display window within the recording can be set using the scroll bar at the bottom of the chart display, or by entering a starting time into the **Start Time** box.
+
+**Vertical:** Select **View > Zoom in..** to increase the vertical magnification of the displayed region of a selected signal channel. Select **View > Zoom out..** to decrease the vertical magnification of the displayed region of a selected signal channel. 
+
+**Grid Lines:** Select **View > Show Grid** to turn on or off grid lines on the chart display.
+
+
+
+
+
+
