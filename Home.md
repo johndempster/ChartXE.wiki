@@ -1,4 +1,4 @@
-Chart is a digital chart recorder program for making recordings of analogue signals from physiologicaexperiments. It emulates many of the properties of the conventional paper chart recorder but stores the results in digitised form in computer memory.
+Chart is a digital chart recorder program for making recordings of analogue signals from physiological experiments. It emulates many of the properties of a conventional paper chart recorder but stores the results in digitised form in computer memory.
 
 ![alt](https://github.com/user-attachments/assets/54c73d17-7d3d-4aa6-b06e-22b62e4e8feb)
 
