@@ -4,7 +4,7 @@
 
 **File > Save File** Updates the currently open data file with any changes made after recording.
 
-**File > Save File As.. ** Makes a copy of the currently open Chart data file in another file or folder.
+**File > Save File As..** Makes a copy of the currently open Chart data file in another file or folder.
 
 **File > Save to Tab-Text File..** Saves the recorded signals in the currently open Chart data file to a tab-text format file which can be imported into Microsoft Excel or other graph plotting software or spreadsheet software.
 
@@ -13,6 +13,8 @@
 **File > Save Settings..** Saves the current set of Chart amplifier and recording settings to a (*.set) settings file.
 
 **File > Print..** Prints a hardcopy of the the signals currently displayed on the Chart screen.
+
+![alt](https://github.com/user-attachments/assets/4c7756f2-d894-4716-ab1e-3ce1b7bd19da)
 
 **Calibration Bars** Calibration bars are added adjacent to the plotted traces indicating the magnitude and units of the signal level for each channel, and time. The bars are initially set to 10% of the displayed range. You can alter the size of these bars by entering new values in the Calibration Bars table. Note that if a bar value is set to zero (or a blank entry), the bar is not displayed.
 
