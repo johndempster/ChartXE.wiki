@@ -23,10 +23,10 @@ The type face and size of the text used to label the plot can be set using **Typ
 The **Line Width** box sets the thickness of the lines used to draw the traces. 
 Check **Show Zero Levels** to determines whether the signal zero levels are indicated by horizontal dotted lines (on by default). Check **Use Colour** to print lines in colours. Check **Show Labels** to print labels with the chart lines.
 
-**Print Range** Select **Window** to print out the part of the recording currently displayed in the chart window on the screen. Select **Whole File** to print out the complete recording stored in the file on a series of pages. Select the channels to be printed from
+**Print Range** Select **Window** to print out the part of the recording currently displayed in the chart window on the screen. Select **Whole File** to print out the complete recording stored in the file on a series of pages. Select the channels to be printed from the **Selection** list.
 Once the desired settings have been made, select **Print** to output the recording to the printer.
 
-**File > Print Setup..** Select the printer to be used to be used and to change the size and orientation of the printed page.
+**Print Setup** Click to select the printer to be used to be used and to change the size and orientation of the printed page.
 
 **Orientation: Portrait vs. Landscape** In **Portrait** orientation the traces are printed upright as is normal on a page of text. In **Landscape** mode the printed records are rotated 90 degrees before being printed on the page. 
 
