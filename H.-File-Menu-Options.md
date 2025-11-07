@@ -19,7 +19,7 @@
 **Calibration Bars** Calibration bars are added adjacent to the plotted traces indicating the magnitude and units of the signal level for each channel, and time. The bars are initially set to 10% of the displayed range. You can alter the size of these bars by entering new values in the Calibration Bars table. Note that if a bar value is set to zero (or a blank entry), the bar is not displayed.
 
 **Page Size and Typeface** The size of the printing area on the page can be specified by setting the **Page Margins** (Left, Right Top, Bottom). 
-The type face and size of the text used to label the plot can be set using **Font Name** and **Font Size**. 
+The type face and size of the text used to label the plot can be set using **Typeface** and **Size**. 
 The **Line Thickness** box sets the thickness of the lines used to draw the traces. 
 The **Show Zero Levels** check box determines whether the signal zero levels are indicated by horizontal dotted lines (on by default).
 
