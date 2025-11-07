@@ -20,8 +20,8 @@
 
 **Page Size and Typeface** The size of the printing area on the page can be specified by setting the **Page Margins** (Left, Right Top, Bottom). 
 The type face and size of the text used to label the plot can be set using **Typeface** and **Size**. 
-The **Line Thickness** box sets the thickness of the lines used to draw the traces. 
-The **Show Zero Levels** check box determines whether the signal zero levels are indicated by horizontal dotted lines (on by default).
+The **Line Width** box sets the thickness of the lines used to draw the traces. 
+Check **Show Zero Levels** to determines whether the signal zero levels are indicated by horizontal dotted lines (on by default).
 
 **Print Range** Select **Window** to print out the part of the recording currently displayed in the chart window on the screen. Select **Whole File** to print out the complete recording stored in the file on a series of pages. 
 Once the desired settings have been made, select **Print** to output the recording to the printer.
